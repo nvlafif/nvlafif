@@ -11,8 +11,8 @@ I'm a Computer Engineering Graduate with a strong interest in Software Engineeri
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB" width="50" height="50"/>
 </p>
 
-### 📊 Most Used Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nvlafif&layout=compact&langs_count=8&theme=tokyonight)
+### Most Used Languages
+![GitHub Metrics](./metrics.svg)
 
 
 ### GitHub Stats
