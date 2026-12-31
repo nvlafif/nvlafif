@@ -21,3 +21,6 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_details: bytes-size, percentage
           plugin_languages_ignored: html, css
+          extras_css: |
+            svg { background-color: #0d1117; border-radius: 10px; }
+            .field { color: #c9d1d9; }
